@@ -1,0 +1,93 @@
+[
+  {
+    "name": "HTML",
+    "image": "static/skills/html.svg",
+    "height": "50px"
+  },
+  {
+    "name": "CSS",
+    "image": "static/skills/css.svg",
+    "height": "50px"
+  },
+  {
+    "name": "JavaScript",
+    "image": "static/skills/javascript.svg",
+    "height": "50px"
+  },
+  
+  {
+    "name": "Python",
+    "image": "static/skills/python.svg",
+    "height": "50px"
+  },
+  
+  {
+    "name": "Node.js",
+    "image": "static/skills/nodejs.svg",
+    "height": "45px"
+  },
+  {
+    "name": "Express",
+    "image": "static/skills/express.svg",
+    "height": "25px"
+  },
+  {
+    "name": "C#",
+    "image": "static/skills/Logo_C_sharp.svg.png",
+    "height": "80px"
+  },
+  {
+    "name": "Aws",
+    "image": "static/skills/Amazon_Web_Services_Logo.svg.png",
+    "height": "80px"
+  },
+  {
+    "name": "Java",
+    "image": "static/skills/java-4-logo.svg",
+    "height": "80px"
+  },
+  {
+    "name": "Machine Learning",
+    "image": "static/skills/Hey_Machine_Learning_Logo.png",
+    "height": "80px"
+  },
+  {
+    "name": "Data Structures",
+    "image": "static/skills/ds.png",
+    "height": "80px"
+  },
+  {
+    "name": "C",
+    "image": "static/skills/cc.svg",
+    "height": "80px"
+  },
+  {
+    "name": "MySQL",
+    "image": "static/skills/mysql.svg",
+    "height": "80px"
+  },
+{
+    "name": "Selenuim",
+    "image": "static/skills/Selenium_Logo.svg.png",
+    "height": "80px"
+  },
+  
+   {
+    "name": "PowerBI",
+    "image": "static/skills/New_Power_BI_Logo.svg.png",
+    "height": "80px"
+  },
+  {
+    "name": "Azure",
+    "image": "static/skills/Microsoft_Azure.svg.png",
+    "height": "80px"
+  },
+  
+  
+  
+  {
+    "name": "Git",
+    "image": "static/skills/git.svg",
+    "height": "50px"
+  }
+]
